@@ -1,4 +1,4 @@
-- [Accueil](https://github.com/jeanmichelly/MealSquare/wiki/Accueil)
+- [Accueil](https://github.com/jeanmichelly/MealSquare/wiki)
 - [Guide d'installation](https://github.com/jeanmichelly/MealSquare/wiki/Accueil#ii-guide-dinstallation)
  - [Déploiement en local](https://github.com/jeanmichelly/MealSquare/wiki/Deploiement-en-local)
  - [Déploiement en production](https://github.com/jeanmichelly/MealSquare/wiki/D%C3%A9ploiement-en-Production)
