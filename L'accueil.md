@@ -29,7 +29,7 @@ On retrouve aussi sur la page d'accueil plusieurs types de recettes mise en avan
 
 ### Raccourcis
 
-Pour pouvoir naviguer aisément à travers les recettes nous avons prévu un bloc permettant de choisir quel type de recettes vous intéresse. Pour pour plus d'informations sur cette fonctionnalité [cliquez ici](https://github.com/AndreMarvell/MealSquare/wiki/Raccourcis)
+Pour pouvoir naviguer aisément à travers les recettes nous avons prévu un bloc permettant de choisir quel type de recettes vous intéresse. Pour pour plus d'informations sur cette fonctionnalité [cliquez ici](https://github.com/jeanmichelly/MealSquare/wiki/Raccourcis)
 
 
 ### Dernières recettes & dernières actualités
