@@ -48,7 +48,7 @@ set :web_path, "web"
 set :user, "mealsquare"
 set :upload_path, web_path + "/uploads" 
 
-set :repository, "git@github.com:AndreMarvell/MealSquare.git" 
+set :repository, "git@github.com:jeanmichelly/MealSquare.git" 
 set :branch, "master" 
 set :scm, :git 
 set :deploy_via, :rsync_with_remote_cache 
