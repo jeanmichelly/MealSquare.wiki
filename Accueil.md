@@ -72,5 +72,5 @@ familiariser avec toutes les fonctionnalités de la plateforme.
 - [Les ingrédients](https://github.com/jeanmichelly/MealSquare/wiki/Les-ingr%C3%A9dients)
 - [Les actualités](https://github.com/jeanmichelly/MealSquare/wiki/Les-actualit%C3%A9s)
 - [Le Profil](https://github.com/jeanmichelly/MealSquare/wiki/Le-profil)
-- [La Recherche](https://github.com/jeanmichelly/MealSquare/wiki/La-recherche)
-- [Contact](https://github.com/jeanmichelly/MealSquare/wiki/La-messagerie)
+- [La recherche](https://github.com/jeanmichelly/MealSquare/wiki/La-recherche)
+- [Le messagerie](https://github.com/jeanmichelly/MealSquare/wiki/La-messagerie)
