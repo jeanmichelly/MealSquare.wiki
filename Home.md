@@ -1,3 +1,11 @@
+
+<img alt="MealSquare logo" width="300px" src="http://mealsquare.ovh/images/ico/logo.jpg"><img src="http://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2014/12/1418948033symfony-logo.png" alt="Logo Foodsquare" width="40px"/>
+MealSquare
+========================
+
+MealSquare est une application web de gestion de recette MARMITON like. Développé avec le framework PHP [Symphony2](http://symfony.com/), il permettra d'apporter en plus une multitude de fonctionnalités.
+
+
 ## I. Présentation du service
 
 MealSquare est une application web de gestion de recette permettant le stockage et la gestion de recettes de cuisines qui offrira plusieurs fonctionnalités parmi lesquelles : 
@@ -74,3 +82,20 @@ familiariser avec toutes les fonctionnalités de la plateforme.
 - [Le profil](https://github.com/jeanmichelly/MealSquare/wiki/Le-profil)
 - [La recherche](https://github.com/jeanmichelly/MealSquare/wiki/La-recherche)
 - [La messagerie](https://github.com/jeanmichelly/MealSquare/wiki/La-messagerie)
+
+## License
+
+* [Apache Version 2.0](http://www.apache.org/licenses/LICENSE-2.0.html)
+
+
+## Etude du projet
+
+* [Analyse de l'Existant](https://docs.google.com/document/d/1Uv1NDfb1atww4CNMw8XGFCvzRu5vdyqzPKRxzmqLEl0/edit?usp=sharing)
+* [Cahier Des Charges](https://docs.google.com/document/d/1DRC2f4Y-OtlTN77_CravyZIK4N0oOoOeETYOGEfbWnU/edit?usp=sharing)
+* [Architecture Logicielle](https://docs.google.com/document/d/1jTZSYPerp4HDEJnJPzsXd3Ee_ruQsMtXpYt1XhoVcfo/edit?usp=sharing)
+* [Spécification de l'interface utilisateur](https://docs.google.com/document/d/10oR_p8ySDrjrTTO1yAA97ZWhjM9BcM05QfRdyvNYo4s/edit?usp=sharing)
+* [Mise au point jeux de tests](https://docs.google.com/document/d/1yaWnDB80-zMD3zqK-55QwSvKKyfgeCKJuGWoFhm1cQM/edit?usp=sharing)
+
+
+## Bundles Utilisés
+
