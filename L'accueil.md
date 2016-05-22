@@ -1,7 +1,7 @@
-![Page d'accueil](https://s-media-cache-ak0.pinimg.com/originals/e1/81/87/e181873dfb9bc6d40a68a6eeb4a6def7.png) 
+![Page d'accueil](http://img11.hostingpics.net/pics/6497071accueil.png) 
 
 Comme toutes les pages du site, la page d'accueil comprends une barre de navigation contenant : 
-- le menu avec des liens permettant de naviguer sur tout le site.
+- le menu avec des liens permettant de naviguer sur tout le site et de changer la langue.
 - 3 principaux boutons de raccourci vers les principales fonctionnalités du site:
  - Ajouter une recette : 
  - Se connecter
