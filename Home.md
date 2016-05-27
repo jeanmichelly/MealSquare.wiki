@@ -96,7 +96,3 @@ familiariser avec toutes les fonctionnalités de la plateforme.
 * [Architecture Logicielle](https://docs.google.com/document/d/1jTZSYPerp4HDEJnJPzsXd3Ee_ruQsMtXpYt1XhoVcfo/edit?usp=sharing)
 * [Spécification de l'interface utilisateur](https://docs.google.com/document/d/10oR_p8ySDrjrTTO1yAA97ZWhjM9BcM05QfRdyvNYo4s/edit?usp=sharing)
 * [Mise au point jeux de tests](https://docs.google.com/document/d/1yaWnDB80-zMD3zqK-55QwSvKKyfgeCKJuGWoFhm1cQM/edit?usp=sharing)
-
-
-## Bundles Utilisés
-
