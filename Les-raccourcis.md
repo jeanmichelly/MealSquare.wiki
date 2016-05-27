@@ -1,12 +1,16 @@
 
-![Raccourcis](https://s-media-cache-ak0.pinimg.com/originals/fa/c6/a9/fac6a9aed342061dfd60e6289126086b.png)
+![Raccourcis](http://img15.hostingpics.net/pics/7324561raccourcis.png)
 
 Pour pouvoir naviguer aisément à travers les recettes nous avons prévu des blocs permettant de choisir intuitivement le type de recettes qui vous intéresse. 
 
-![Raccourcis](https://s-media-cache-ak0.pinimg.com/originals/fd/02/cd/fd02cd82c4df0f4c55d96154b248ca44.png)
+![Raccourcis](http://img15.hostingpics.net/pics/8031452raccourcis.png)
 
-Présents sur la page d'accueil, le listing des recettes et des ingrédients, ces bloc contiennent  une liste d'icône qui au simple clic redirige vers la page ***Raccourci*** contenant une liste de recettes correspondant à cet icône (un ingrédient soit une spécialité ou un pays).
+Présents sur la page d'accueil, le listing des recettes et des ingrédients, ces bloc contiennent  une liste d'icône qui au simple clic redirige vers la page ***Raccourci*** contenant une liste de recettes correspondant à cet icône (Cela peut être un ingrédient, une spécialité ou un pays).
 
-***Exemple:*** si vous cliquez sur l'icône bœuf vous allez être redirigé vers la page raccourci affichons l'ensemble des recettes contenant du bœuf.
+***Exemple1:*** si vous cliquez sur l'icône poisson vous allez être redirigé vers la page raccourci affichant l'ensemble des recettes contenant du poisson.
 
-![Page Raccourci](https://s-media-cache-ak0.pinimg.com/originals/68/6c/0d/686c0dfd3bc995884acdad53161ed179.png)
+![Page Raccourci](http://img11.hostingpics.net/pics/2993503raccourcis.png)
+
+***Exemple2:*** si vous cliquez sur l'icône pays, vous avez la possibilité de choisir un pays sur la carte et vous serez redirigé vers la page raccourci affichant l'ensemble des recettes de ce pays.
+
+![Page Raccourci](http://img11.hostingpics.net/pics/9176204raccourcis.png)
