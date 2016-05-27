@@ -3,22 +3,22 @@
 Comme toutes les pages du site, la page d'accueil comprends une barre de navigation contenant : 
 - le menu avec des liens permettant de naviguer sur tout le site et de changer la langue.
 - 3 principaux boutons de raccourci vers les principales fonctionnalités du site:
- - Ajouter une recette : 
+ - Ajouter une recette
  - Se connecter
  - Rechercher
 
-Si vous êtes déjà inscrit cette première page vous affichera des boutons pour vous diriger vers votre profil. Dans le cas contraire elle affichera de boutons pour pouvoir vous inscrire et vous connecter directement.
+Si vous êtes déjà connecté, cette page vous affichera un bouton pour vous diriger vers votre profil. Dans le cas contraire elle affichera un bouton pour pouvoir vous inscrire et vous connecter directement.
 
 ### Les chiffres de MealSquare
 
 ![Les Chiffres](https://s-media-cache-ak0.pinimg.com/originals/29/69/ee/2969ee923c6ec01923313910a638fffa.png)
 
 L'un des éléments affichés sur la page d'accueil sont les statistiques de MealSquare.
-Ce bloc affiche le nombre de recettes ingrédients de membres d'articles de photos et des vidéos totale qui il y a sur la plate-forme.
+Ce bloc affiche le nombre de recettes, d'ingrédients, de membres, d'articles, des photos et des vidéos totale qu'il y a sur la plate-forme.
 
 ### Les recettes phares
 
-![Les recettes phares](https://s-media-cache-ak0.pinimg.com/originals/17/26/7c/17267cde268e44101367eff1710206f0.png)
+![Les recettes phares](http://img15.hostingpics.net/pics/7932882accueil.png)
 
 On retrouve aussi sur la page d'accueil plusieurs types de recettes mise en avant par les administrateurs du site et consultable au simple clic, dont:
 - La recette du jour
