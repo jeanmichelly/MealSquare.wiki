@@ -80,6 +80,14 @@ Si vous voulez ajouter une nouvelle recette, il vous suffit de cliquer sur le bo
 
 Il ne vous restera qu'à remplir l'ensemble des champs et enregistrer la recette.
 
+#### Ajouter plusieurs recettes
+
+Si vous voulez ajouter plusieurs recettes en même temps, il vous suffit de cliquer sur le bouton ***Ajout de plusieurs recette*** présent sur la page d'ajout d'une recette. Vous serez par la suite redirigé vers la page d'import de recettes.
+
+![Ajouter des recettes](http://img15.hostingpics.net/pics/47948110recettes.png)
+
+Il ne vous restera qu'à remplir l'ensemble des champs et enregistrer les recettes.
+
 #### Modifier une recette
 
 Pour modifier une recette, vous pouvez simplement cliquer sur le bouton d'édition accessible: 
