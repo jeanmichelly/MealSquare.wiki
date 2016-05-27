@@ -77,6 +77,7 @@ familiariser avec toutes les fonctionnalités de la plateforme.
 
 - [L'accueil](https://github.com/jeanmichelly/MealSquare/wiki/L'accueil)
 - [Le catalogue de recette](https://github.com/jeanmichelly/MealSquare/wiki/Le-catalogue-de-recette)
+- [Les raccourcis](https://github.com/jeanmichelly/MealSquare/wiki/Les-raccourcis)
 - [Les ingrédients](https://github.com/jeanmichelly/MealSquare/wiki/Les-ingr%C3%A9dients)
 - [Les actualités](https://github.com/jeanmichelly/MealSquare/wiki/Les-actualit%C3%A9s)
 - [Le profil](https://github.com/jeanmichelly/MealSquare/wiki/Le-profil)
