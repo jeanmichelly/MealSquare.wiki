@@ -11,6 +11,6 @@ Présents sur la page d'accueil, le listing des recettes et des ingrédients, ce
 
 ![Page Raccourci](http://img11.hostingpics.net/pics/2993503raccourcis.png)
 
-***Exemple2:*** si vous cliquez sur l'icône pays, vous avez la possibilité de choisir un pays sur la carte et vous serez redirigé vers la page raccourci affichant l'ensemble des recettes de ce pays.
+***Exemple2:*** si vous cliquez sur l'icône pays, vous avez la possibilité de choisir un pays sur la carte et vous serez redirigé vers la page raccourci affichant l'ensemble des recettes de ce pays. La couleur bleue foncé correspond aux pays qui ont au moins une recette dans la plateforme.
 
 ![Page Raccourci](http://img11.hostingpics.net/pics/9176204raccourcis.png)
