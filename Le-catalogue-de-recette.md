@@ -1,36 +1,44 @@
 ## Listing
 
-Pour afficher la liste des recettes, il suffit de cliquer sur Recettes dans la barre de navigation. Cette page affiche l'ensemble des recettes triées par ordre alphabétique et paginées à raison de 20 recettes par page. Pour afficher une recette il vous suffit de cliquer sur son image.
+Pour afficher la liste des recettes, il suffit de cliquer sur Recettes dans la barre de navigation. Cette page affiche l'ensemble des recettes triées par date de publication de la plus récente à la plus ancienne et paginées à raison de 20 recettes par page. Pour afficher une recette il vous suffit de cliquer sur son image (au survol d'une recette on peut y voir "Détail sur la recette"). On peut filtrer par date de publication ou par titre de manière ascendante ou descendante.
 
-![Listing recette](https://s-media-cache-ak0.pinimg.com/originals/1f/eb/53/1feb5342a832abd7f5cfbdc2779842cd.png)
+![Listing recette](http://img15.hostingpics.net/pics/5974271recettes.png)
+
+## Filtres avancés
+
+Pour accéder à des filtres avancés, il suffit de cliquer sur Filtres. On peut filtrer par titre, difficulté, temps de préparation, temps de cuisson et par ingrédients. L'affichage se rafraichit en temps réel.
+
+![Listing recette filterable](http://img15.hostingpics.net/pics/7122922recettes.png)
 
 ## Affichage
 
 Affichant l'ensemble des informations sur les recettes, cette page est accessible soit à partir du listing de recette soit à partir toutes les autres pages du sites listant des recettes. 
 
-L'interface de cette fenêtre n'est pas la même en mode ***connecté*** et ***non connecté***
+L'interface de cette fenêtre n'est pas la même en mode ***connecté/non connecté*** et en tant que ***propriétaire/non propriétaire*** de la recette.
 
 #### En étant non connecté
 
-![Recette](https://s-media-cache-ak0.pinimg.com/originals/e1/3d/e2/e13de293cd37569418286edb8034f2a4.png)
+![Recette](http://img15.hostingpics.net/pics/4787143recettes.png)
 
 Lorsque vous n'êtes pas connecté sur MealSquare, la consultation d'une recette ne vous affiche que des informations de bases. Vous ne pouvez pas vraiment interagir avec le site pour noter, aimer ou ajouter une recette à vos favoris.  
 
 #### En étant connecté et non propriétaire de la recette
 
-![Recette](https://s-media-cache-ak0.pinimg.com/originals/45/a5/79/45a5799ac2c4419c3fa385aa8050e925.png)
+![Recette](http://img15.hostingpics.net/pics/5684724recettes.png)
 
-Lorsque vous consultez une recette dont vous n'êtes pas le proprietaire, certaines informations sont omises, c'est le cas par exemple de : 
+Lorsque vous consultez une recette dont vous n'êtes pas le propriétaire, certaines informations sont omises, c'est le cas par exemple de : 
 - La liste des versions de la recette
 - Les boutons d'édition et de suppression qui sont désactivé
+- Le bouton pour créer une nouvelle version
 
 #### En étant connecté et propriétaire de la recette
 
-![Recette](https://s-media-cache-ak0.pinimg.com/originals/07/59/f3/0759f31b13f93f2a13401a175afbf99c.png)
+![Recette](http://img15.hostingpics.net/pics/7314315recettes.png)
 
 Lorsque vous consultez une recette que vous avez ajouté, plusieurs informations supplémentaires vous sont affichée, dont parmi : 
 - La liste des versions de la recette
 - Les boutons d'édition et de suppression sont activés
+- Le bouton pour créer une nouvelle version
 
 #### Accéder aux ingrédients
 
@@ -68,7 +76,7 @@ Pour imprimer une recette, il vous suffit de cliquer sur le bouton ***Imprimer**
 
 Si vous voulez ajouter une nouvelle recette, il vous suffit de cliquer sur le bouton ***Ajouter une recette*** présent sur toutes les pages du sites. Vous serez par la suite redirigé vers la page d'ajout d'une recette.
 
-![Ajouter une recette](https://s-media-cache-ak0.pinimg.com/originals/c6/91/0f/c6910fe4135d761814e12d2957f78994.png)
+![Ajouter une recette](http://img15.hostingpics.net/pics/5586738recettes.png)
 
 Il ne vous restera qu'à remplir l'ensemble des champs et enregistrer la recette.
 
@@ -81,7 +89,7 @@ Pour modifier une recette, vous pouvez simplement cliquer sur le bouton d'éditi
 
 Vous serez redirigé vers la fenêtre d'édition de la recette.
 
-![Edition recette](https://s-media-cache-ak0.pinimg.com/736x/91/db/78/91db7842fe63df11ba79315f62fb4f6d.jpg)
+![Edition recette](http://img15.hostingpics.net/pics/1679319recettes.png)
 
 ***PS:*** le Vous devez impérativement être propriétaire de cette recette.
 
@@ -94,10 +102,20 @@ Pour créer une version d'une recette, il vous suffit de cliquer sur le bouton d
 
 ***PS:*** Seul le propriétaire d'une recette peut créer des versions de cette recette.
 
+#### Définir une version en tant que recette mère
+
+Parmi les versions d'une recette, une recette peut être définie comme recette mère. Il s'agit d'identifier la recette à retenir et qui pourrait potentiellement être mise en publique. Une version qui n'est plus recette mère n'est donc plus visible par les autres utilisateurs.
+
+![Création de version](http://img15.hostingpics.net/pics/5878216recettes.png)
+
+#### Suppression multiple de versions
+
+On peut supprimer plusieurs versions en même temps. Il suffit de cliquer sur le bouton de suppression dans la liste des versions.
+
+![Suppression de versions](http://img15.hostingpics.net/pics/1568737recettes.png)
+
 #### Créer une variante
 
 ![Ajout de variante de recette](https://s-media-cache-ak0.pinimg.com/originals/bb/61/7a/bb617aca006707373704ec7de36a0f23.png)
 
 Pour créer une variante d'une recette, il vous suffit de cliquer sur le bouton de ***Créer une variante de cette recette*** et vous serez redirigé vers la page d'ajout de variante.
-
-***PS:*** Vous ne pouvez ajouter une variante d'une recette que si elle ne vous appartient pas.
