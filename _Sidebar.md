@@ -11,3 +11,4 @@
  - [Le profil](https://github.com/jeanmichelly/MealSquare/wiki/Le-profil)
  - [La recherche](https://github.com/jeanmichelly/MealSquare/wiki/La-recherche)
  - [La messagerie](https://github.com/jeanmichelly/MealSquare/wiki/La-messagerie)
+ - [L'administration](https://github.com/jeanmichelly/MealSquare/wiki/L'administration)
