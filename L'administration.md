@@ -10,7 +10,7 @@ Vous pouvez visualiser un récapitulatif des nouvelles recettes, des nouveaux co
 
 Vous pouvez visualiser toutes les recettes présentes dans la base de données sur la page des recettes. Vous pouvez ensuite **cliquer sur une recette** pour l’éditer ou **cliquer sur le bouton d'action** en haut à droite puis **ajouter un nouveau** pour ajouter une nouvelle recette.
 
-![Contacts](http://img15.hostingpics.net/pics/767646RecetteIGEdit.png)
+![Contacts](http://img15.hostingpics.net/pics/520234RecetteIGEdit.png)
 
 Vous pouvez visualiser et modifier tous les champs de la recette. Les champs obligatoires à remplir pour définir une recette sont : le titre, la difficulté, le nombre de personnes, le temps de préparation et la description.
 
