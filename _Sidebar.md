@@ -4,7 +4,7 @@
  - [Déploiement en production](https://github.com/jeanmichelly/MealSquare/wiki/D%C3%A9ploiement-en-Production)
 - [Guide d'utilisation](https://github.com/jeanmichelly/MealSquare/wiki#iii-guide-dutilisation)
  - [L'accueil](https://github.com/jeanmichelly/MealSquare/wiki/L'accueil)
- - [Le catalogue de recette](https://github.com/jeanmichelly/MealSquare/wiki/Le-catalogue-de-recette)
+ - [Le catalogue de recettes](https://github.com/jeanmichelly/MealSquare/wiki/Le-catalogue-de-recette)
  - [Les raccourcis](https://github.com/jeanmichelly/MealSquare/wiki/Les-raccourcis)
  - [Les ingrédients](https://github.com/jeanmichelly/MealSquare/wiki/Les-ingr%C3%A9dients)
  - [Les actualités](https://github.com/jeanmichelly/MealSquare/wiki/Les-actualit%C3%A9s)
