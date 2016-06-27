@@ -51,4 +51,10 @@ Vous pourrez également à partir de cette fenêtre supprimer une recette de vos
 
 Pour accéder aux badges que vous avez obtenu, cliquez simplement sur l'onglet ***Mes Badges***
 
+Pour le moment, 4 badges ont été mis en place : 
+* Meilleure recette : Obtenu pour avoir eu au moins 5 likes sur une recette
+* Première recette : Obtenu pour avoir ajouté votre première recette
+* Multi-recettes : Obtenu pour avoir ajouté au moins 10 recettes
+* Premier commentaire : Obtenu pour avoir écrit votre premier commentaire sur une recette
+
 ![Badges](http://img15.hostingpics.net/pics/3135456profil.png)
