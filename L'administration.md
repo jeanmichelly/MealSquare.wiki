@@ -2,13 +2,13 @@
 
 ![Contacts](http://img15.hostingpics.net/pics/714387Vueglobale.png)
 
-Vous pouvez visualiser un récapitulatif des nouvelles recettes, des nouveaux commentaires et des nouveaux utilisateurs sur la page d’accueil du module d'administration.
+Vous pouvez visualiser sur la page d’accueil du module d'administration : un récapitulatif des recettes, des commentaires et des utilisateurs ajoutés récemment.
 
 ## Gestion des recettes
 
 ![Contacts](http://img15.hostingpics.net/pics/512265RecetteVue.png)
 
-Vous pouvez visualiser toutes les recettes présentes dans la base de données sur la page des recettes. Vous pouvez ensuite **cliquer sur une recette** pour l’éditer ou **cliquer sur le bouton d'action** en haut à droite puis **ajouter un nouveau** pour ajouter une nouvelle recette.
+Vous pouvez visualiser toutes les recettes présentes dans la base de données. Vous pouvez également cliquer sur une recette pour l’**éditer**, cliquer sur le bouton d'action puis cliquer sur ajouter pour ajouter une nouvelle recette, cliquer sur le bouton filtres pour filtrer la recherche.
 
 ![Contacts](http://img15.hostingpics.net/pics/520234RecetteIGEdit.png)
 
