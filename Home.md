@@ -8,7 +8,7 @@ MealSquare est une application web de gestion de recette MARMITON like. Dévelop
 
 ## I. Présentation du service
 
-MealSquare est une application web de gestion de recette permettant le stockage et la gestion de recettes de cuisines qui offrira plusieurs fonctionnalités parmi lesquelles : 
+MealSquare est une application web de gestion de recette permettant le stockage et la gestion de recettes de cuisines et qui offre plusieurs fonctionnalités parmi lesquelles : 
 - Trouver une recette selon la nature du plat, sa complexité, etc. 
 - Trouver différentes recettes réalisant un plat donné. 
 - Modifier une recette et mémoriser les différentes versions d'une recette en offrant la possibilité d'éliminer de la base une recette donnée.
@@ -22,8 +22,8 @@ MealSquare est une application web de gestion de recette permettant le stockage 
 
 ### Utilisateurs Cibles
 
-Le service qui sera développé s’adressera au grand public avec pour condition d’être intéressé par la cuisine. Cela peut aller du simple cuisinier occasionnel au chef cuisinier.
-Cette population comprendra deux principales catégories de personnes :
+Le service s’adresse au grand public avec pour condition d’être intéressé par la cuisine. Cela peut aller du simple cuisinier occasionnel au chef cuisinier.
+Cette population comprend deux principales catégories de personnes :
 - Les simples visiteurs : Utilisateurs non actifs du service qui le visiteront pour consulter les différentes recettes.
 - Les éditeurs : Utilisateurs qui participeront activement sur le service en éditant des recettes et autres
 
