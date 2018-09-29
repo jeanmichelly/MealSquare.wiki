@@ -1,4 +1,4 @@
-![Recherche](http://img11.hostingpics.net/pics/4306831recherche.png)
+![Recherche](http://image.noelshack.com/fichiers/2018/39/6/1538252790-1-recherche.png)
 
 Toutes les pages du site comprennent dans la barre de navigation un bouton qui redirige vers la page de recherche. Une fois sur cette page, vous pouvez remplir le formulaire en fonction des recettes que vous recherchez.
 
