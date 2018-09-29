@@ -1,4 +1,3 @@
-![](http://image.noelshack.com/fichiers/2018/39/6/1538241417-logo.png)
 <img alt="MealSquare logo" width="300px" src="http://image.noelshack.com/fichiers/2018/39/6/1538241417-logo.png"><img src="http://dab1nmslvvntp.cloudfront.net/wp-content/uploads/2014/12/1418948033symfony-logo.png" alt="Logo Foodsquare" width="40px"/>
 MealSquare
 ========================
