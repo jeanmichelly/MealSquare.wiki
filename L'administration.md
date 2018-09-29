@@ -18,43 +18,39 @@ Vous pouvez **modifier** tous les champs de la recette. Les champs obligatoires 
 
 Vous pouvez modifier et ajouter des ingrédients à la recette avec la quantité et l'unité de mesure.
 
-![Contacts](http://image.noelshack.com/fichiers/2018/39/6/1538253284-4-admin.png)
+![Contacts](http://image.noelshack.com/fichiers/2018/39/7/1538259376-5-admin.png)
 
 Vous pouvez modifier et ajouter des étapes à la recette en modifiant le champ description en faisant attention de bien garder la même syntaxe.
 
 ## Gestion des ingrédients
 
-![Contacts](http://img15.hostingpics.net/pics/112768IngredientVue.png)
+![Contacts](http://image.noelshack.com/fichiers/2018/39/7/1538259390-6-admin.png)
 
 Vous pouvez visualiser tous les ingrédients présents dans la base de données. Vous pouvez également cliquer sur un ingrédient pour l’**éditer**, cliquer sur le bouton d'action puis cliquer sur ajouter pour **ajouter** un nouveau ingrédient, cliquer sur le bouton filtres pour **filtrer** la recherche.
 
-![Contacts](http://img15.hostingpics.net/pics/899963IngredientEdit.png)
+![Contacts](http://image.noelshack.com/fichiers/2018/39/7/1538259408-7-admin.png)
 
 Vous pouvez modifier tous les champs de l'ingrédient.
 
 ## Gestion des médias
 
-![Contacts](http://img15.hostingpics.net/pics/476201MediaVue.png)
+![Contacts](http://image.noelshack.com/fichiers/2018/39/7/1538259451-8-admin.png)
 
 Vous pouvez visualiser l'ensemble des photos des recettes publiées pour mieux contrôler.
 
 ## Gestion des utilisateurs
 
-![Contacts](http://img15.hostingpics.net/pics/682597UserVue.png)
+![Contacts](http://image.noelshack.com/fichiers/2018/39/7/1538259469-9-admin.png)
 
 Vous pouvez visualiser tous les utilisateurs présents dans la base de données. Vous pouvez également cliquer sur un utilisateur pour l’**éditer**, cliquer sur le bouton d'action puis cliquer sur ajouter pour **ajouter** un nouveau utilisateur, cliquer sur le bouton filtres pour **filtrer** la recherche.
 
-![Contacts](http://img15.hostingpics.net/pics/429541UserEdit.png)
+![Contacts](http://image.noelshack.com/fichiers/2018/39/7/1538259492-10-admin.png)
 
 Vous pouvez **modifier** tous les champs d'un utilisateur.
 
-![Contacts](http://img15.hostingpics.net/pics/953500UserExtras.png)
+![Contacts](http://image.noelshack.com/fichiers/2018/39/7/1538259509-11-admin.png)
 
 ## Gestion des badges
-
-![Contacts](http://img15.hostingpics.net/pics/799071BadgeVue.png)
-
 Vous pouvez visualiser tous les badges présents dans la base de données. Vous pouvez également cliquer sur un badge pour l’**éditer**, cliquer sur le bouton d'action puis cliquer sur ajouter pour **ajouter** un nouveau badge, cliquer sur le bouton filtres pour **filtrer** la recherche.
 
-![Contacts](http://img15.hostingpics.net/pics/603481BadgeEdit.png)
-Vous pouvez **modifier** tous les champs d'un badge.
+Vous pouvez également **modifier** tous les champs d'un badge.
