@@ -18,7 +18,7 @@ Ce bloc affiche le nombre de recettes, d'ingrédients, de membres, d'articles, d
 
 ### Les recettes phares
 
-![Les recettes phares](http://image.noelshack.com/fichiers/2018/39/6/1538251500-1-accueil.png)
+![Les recettes phares](http://image.noelshack.com/fichiers/2018/39/6/1538251523-2-accueil.png)
 
 On retrouve aussi sur la page d'accueil plusieurs types de recettes mise en avant par les administrateurs du site et consultable au simple clic, dont:
 - La recette du jour
