@@ -2,13 +2,13 @@
 
 Pour afficher la liste des recettes, il suffit de cliquer sur Recettes dans la barre de navigation. Cette page affiche l'ensemble des recettes triées par date de publication de la plus récente à la plus ancienne et paginées à raison de 20 recettes par page. Pour afficher une recette il vous suffit de cliquer sur son image (au survol d'une recette on peut y voir "Détail sur la recette"). On peut filtrer par date de publication ou par titre de manière ascendante ou descendante.
 
-![Listing recette](http://img15.hostingpics.net/pics/5974271recettes.png)
+![Listing recette](http://image.noelshack.com/fichiers/2018/39/6/1538251667-1-recettes.png)
 
 ## Filtres avancés
 
 Pour accéder à des filtres avancés, il suffit de cliquer sur Filtres. On peut filtrer par titre, difficulté, temps de préparation, temps de cuisson et par ingrédients. L'affichage se rafraichit en temps réel.
 
-![Listing recette filterable](http://img15.hostingpics.net/pics/7122922recettes.png)
+![Listing recette filterable](http://image.noelshack.com/fichiers/2018/39/6/1538251714-2-recettes.png)
 
 ## Affichage
 
@@ -18,13 +18,13 @@ L'interface de cette fenêtre n'est pas la même en mode ***connecté/non connec
 
 #### En étant non connecté
 
-![Recette](http://img15.hostingpics.net/pics/4787143recettes.png)
+![Recette](http://image.noelshack.com/fichiers/2018/39/6/1538251745-3-recettes.png)
 
 Lorsque vous n'êtes pas connecté sur MealSquare, la consultation d'une recette ne vous affiche que des informations de bases. Vous ne pouvez pas vraiment interagir avec le site pour noter, aimer ou ajouter une recette à vos favoris.  
 
 #### En étant connecté et non propriétaire de la recette
 
-![Recette](http://img15.hostingpics.net/pics/5684724recettes.png)
+![Recette](http://image.noelshack.com/fichiers/2018/39/6/1538251763-4-recettes.png)
 
 Lorsque vous consultez une recette dont vous n'êtes pas le propriétaire, certaines informations sont omises, c'est le cas par exemple de : 
 - La liste des versions de la recette
@@ -33,7 +33,7 @@ Lorsque vous consultez une recette dont vous n'êtes pas le propriétaire, certa
 
 #### En étant connecté et propriétaire de la recette
 
-![Recette](http://img15.hostingpics.net/pics/7314315recettes.png)
+![Recette](http://image.noelshack.com/fichiers/2018/39/6/1538251784-5-recettes.png)
 
 Lorsque vous consultez une recette que vous avez ajouté, plusieurs informations supplémentaires vous sont affichée, dont parmi : 
 - La liste des versions de la recette
@@ -76,7 +76,7 @@ Pour imprimer une recette, il vous suffit de cliquer sur le bouton ***Imprimer**
 
 Si vous voulez ajouter une nouvelle recette, il vous suffit de cliquer sur le bouton ***Ajouter une recette*** présent sur toutes les pages du sites. Vous serez par la suite redirigé vers la page d'ajout d'une recette.
 
-![Ajouter une recette](http://img15.hostingpics.net/pics/5586738recettes.png)
+![Ajouter une recette](http://image.noelshack.com/fichiers/2018/39/6/1538251822-8-recettes.png)
 
 Il ne vous restera qu'à remplir l'ensemble des champs et enregistrer la recette.
 
@@ -84,7 +84,7 @@ Il ne vous restera qu'à remplir l'ensemble des champs et enregistrer la recette
 
 Si vous voulez ajouter plusieurs recettes en même temps, il vous suffit de cliquer sur le bouton ***Ajout de plusieurs recette*** présent sur la page d'ajout d'une recette. Vous serez par la suite redirigé vers la page d'import de recettes.
 
-![Ajouter des recettes](http://img15.hostingpics.net/pics/47948110recettes.png)
+![Ajouter des recettes](http://image.noelshack.com/fichiers/2018/39/6/1538251858-10-recettes.png)
 
 Il ne vous restera qu'à remplir l'ensemble des champs et enregistrer les recettes.
 
