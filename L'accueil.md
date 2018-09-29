@@ -1,4 +1,4 @@
-![Page d'accueil](http://img11.hostingpics.net/pics/6497071accueil.png) 
+![Page d'accueil](http://image.noelshack.com/fichiers/2018/39/6/1538251500-1-accueil.png) 
 
 Comme toutes les pages du site, la page d'accueil comprends une barre de navigation contenant : 
 - le menu avec des liens permettant de naviguer sur tout le site et de changer la langue.
@@ -18,7 +18,7 @@ Ce bloc affiche le nombre de recettes, d'ingrédients, de membres, d'articles, d
 
 ### Les recettes phares
 
-![Les recettes phares](http://img15.hostingpics.net/pics/7932882accueil.png)
+![Les recettes phares](http://image.noelshack.com/fichiers/2018/39/6/1538251500-1-accueil.png)
 
 On retrouve aussi sur la page d'accueil plusieurs types de recettes mise en avant par les administrateurs du site et consultable au simple clic, dont:
 - La recette du jour
