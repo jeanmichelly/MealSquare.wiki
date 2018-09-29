@@ -97,7 +97,7 @@ Pour modifier une recette, vous pouvez simplement cliquer sur le bouton d'éditi
 
 Vous serez redirigé vers la fenêtre d'édition de la recette.
 
-![Edition recette](http://img15.hostingpics.net/pics/1679319recettes.png)
+![Edition recette](http://image.noelshack.com/fichiers/2018/39/6/1538252012-9-recettes.png)
 
 ***PS:*** le Vous devez impérativement être propriétaire de cette recette.
 
@@ -114,13 +114,13 @@ Pour créer une version d'une recette, il vous suffit de cliquer sur le bouton d
 
 Parmi les versions d'une recette, une recette peut être définie comme recette mère. Il s'agit d'identifier la recette à retenir et qui pourrait potentiellement être mise en publique. Une version qui n'est plus recette mère n'est donc plus visible par les autres utilisateurs.
 
-![Création de version](http://img15.hostingpics.net/pics/5878216recettes.png)
+![Création de version](http://image.noelshack.com/fichiers/2018/39/6/1538252124-6-recettes.png)
 
 #### Suppression multiple de versions
 
 On peut supprimer plusieurs versions en même temps. Il suffit de cliquer sur le bouton de suppression dans la liste des versions.
 
-![Suppression de versions](http://img15.hostingpics.net/pics/1568737recettes.png)
+![Suppression de versions](http://image.noelshack.com/fichiers/2018/39/6/1538252139-7-recettes.png)
 
 #### Créer une variante
 
