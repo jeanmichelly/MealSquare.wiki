@@ -1,4 +1,4 @@
-<img alt="MealSquare logo" width="300px" src="http://image.noelshack.com/fichiers/2018/39/6/1538241417-logo.png">
+<img alt="MealSquare logo" width="300px" src="http://image.noelshack.com/fichiers/2018/39/6/1538241417-logo.png"><br>
 ========================
 
 MealSquare est une application web de gestion de recette MARMITON like. Développé avec le framework PHP [Symphony2](http://symfony.com/), il permettra d'apporter en plus une multitude de fonctionnalités.
