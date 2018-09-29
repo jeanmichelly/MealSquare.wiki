@@ -2,13 +2,13 @@
 
 Pour afficher la liste des ingrédients, il suffit de cliquer sur Ingrédients dans la barre de navigation. Cette page affiche l'ensemble des ingrédients triés alphabétiquement. Pour afficher un ingrédient il vous suffit de cliquer sur son image (au survol d'un ingrédient on peut y voir "Détail sur l'ingrédient").
 
-![Listing ingrédients](http://img11.hostingpics.net/pics/1425191ingredients.png)
+![Listing ingrédients](http://image.noelshack.com/fichiers/2018/39/6/1538252296-1-ingredients.png)
 
 ## Filtres avancés
 
 Pour accéder à des filtres avancés, il suffit de cliquer sur Filtres. On peut filtrer par titre et par type. L'affichage se rafraichit en temps réel.
 
-![Ingrédients filterable](http://img11.hostingpics.net/pics/4032302ingredients.png)
+![Ingrédients filterable](http://image.noelshack.com/fichiers/2018/39/6/1538252308-2-ingredients.png)
 
 ## Affichage
 
@@ -36,6 +36,6 @@ C'est ce que nous appelons ***Techniques en vidéo***. Situé en dessous de la d
 
 Si vous voulez ajouter un nouvel ingrédient, il vous suffit de cliquer sur le bouton Ajout d'un nouvel ingrédient. Vous serez par la suite redirigé vers la page d'ajout d'un ingrédient.
 
-![Ajouter un ingrédient](http://img11.hostingpics.net/pics/1362183ingredients.png)
+![Ajouter un ingrédient](http://image.noelshack.com/fichiers/2018/39/6/1538252323-3-ingredients.png)
 
 Il ne vous restera qu'à remplir l'ensemble des champs et enregistrer l'ingrédient.
