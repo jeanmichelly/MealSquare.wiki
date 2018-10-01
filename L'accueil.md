@@ -1,6 +1,6 @@
 ![Page d'accueil](http://image.noelshack.com/fichiers/2018/39/6/1538251500-1-accueil.png) 
 
-Comme toutes les pages du site, la page d'accueil comprends une barre de navigation contenant : 
+Comme toutes les pages du site, la page d'accueil comprend une barre de navigation contenant : 
 - le menu avec des liens permettant de naviguer sur tout le site et de changer la langue.
 - 3 principaux boutons de raccourci vers les principales fonctionnalités du site:
  - Ajouter une recette
